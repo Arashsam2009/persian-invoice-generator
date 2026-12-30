@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+invoice.html
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
